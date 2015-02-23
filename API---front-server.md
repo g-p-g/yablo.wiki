@@ -49,10 +49,10 @@ print json.dumps(result, indent=2)
     "lastblock"
   ], 
   "data": {
-    "merkleroot": "d89cdb6d1d6092450a1f1a5ec4bd362ebad997bd1503ca18a788ab93b3af7877", 
-    "nonce": 2378905344, 
-    "previousblockhash": "00000000d28971313e7ebb809dad91c74ecdd84929d5c0a7e727904be9104418", 
-    "hash": "000000007b3120ca79293397b42bbcb7d1ecea92da7fab9166a90eb647372142", 
+    "merkleroot": "d89cdb6d1d6092450a1f1a5ec...", 
+    "nonce": 2378905344,
+    "previousblockhash": "00000000d28971313e7ebb809...",
+    "hash": "000000007b3120ca79293397b...", 
     "version": 2, 
     "height": 323781, 
     "difficulty": 1, 
@@ -72,14 +72,14 @@ print json.dumps(result, indent=2)
             "value": 25.0020169, 
             "n": 0
           }
-        ], 
-        "blockhash": "000000007b3120ca79293397b42bbcb7d1ecea92da7fab9166a90eb647372142", 
+        ],
+        "blockhash": "000000007b3120ca79293397b...", 
         "vin": [
           {
             "sequence": 4294967295
           }
-        ], 
-        "txid": "713d8b95a4cc8f3bba29e3ce6ee87b3af243bf3a5d14c179c093dbec4c9a1554", 
+        ],
+        "txid": "713d8b95a4cc8f3bba29e3ce6...", 
         "blocktime": 1424669290, 
         "version": 1, 
         "time": 1424669290, 
